@@ -79,6 +79,11 @@ In de python cell hieronder staan enkele waarden gegeven. Het aantal deeltjes $N
 ```{solution} ex-recap-3
 ### YOUR CODE HERE ###
 ```
+BOX_SIZE_0 = 10       
+N = 40                
+V_0 = 1               
+RADIUS = 0.3          
+DT = 0.1 * RADIUS / V_0
 
 ```{exercise} DT
 :label: ex-recap-4
